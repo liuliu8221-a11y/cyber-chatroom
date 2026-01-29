@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WCC2 Cyber Chat | p5.js</title>
+  <!-- 1. 引入p5.js核心库（官方CDN） -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <!-- 2. 直接引入Socket.IO前端库（和服务端4.7.2版本匹配，核心修复！） -->
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <style>
+    /* 赛博风格页面基础样式，和sketch.js统一 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #0a0118;
+      margin: 20px auto;
+      max-width: 920px;
+      padding: 0 10px;
+      font-family: 'Courier New', Courier, monospace;
+    }
+    /* 修复p5.js生成元素的基础样式 */
+    input::placeholder {
+      color: #8800ff;
+      opacity: 0.8;
+      font-family: 'Courier New', Courier, monospace;
+    }
+  </style>
+</head>
+<body>
+  <!-- p5.js画布和元素自动渲染到这里 -->
+  <!-- 引入赛博风格的sketch.js -->
+  <script src="sketch.js"></script>
+</body>
+</html>
